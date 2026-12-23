@@ -28,6 +28,6 @@ return {
   "1803 A meteor shower in France proves rocks fall from space",  -- 26
   "1667 John Milton sells Paradise Lost for 10 pounds",  -- 27
   "1947 The Kon-Tiki raft sets sail across the Pacific",  -- 28
-  "1913 Gideon Sundback patents the modern zip",  -- 29
+  "1913 Gideon Sundback patents an early version of the zip",  -- 29
   "1993 CERN makes the World Wide Web free for everyone",  -- 30
 }

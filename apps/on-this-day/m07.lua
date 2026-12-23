@@ -4,7 +4,7 @@ return {
   "1900 The first Zeppelin airship flies",  -- 2
   "1938 Mallard sets the world speed record for a steam train",  -- 3
   "1862 Lewis Carroll first tells the story of Alice, on a boat trip",  -- 4
-  "1996 Dolly the sheep, the first cloned mammal, is born",  -- 5
+  "1996 Dolly the sheep, the first mammal cloned from an adult cell, is born",  -- 5
   "1885 Louis Pasteur gives the first rabies vaccine",  -- 6
   "1928 Sliced bread is sold for the first time",  -- 7
   "1497 Vasco da Gama sets sail to find a sea route to India",  -- 8

@@ -1,7 +1,7 @@
 -- On This Day: one event for each day of the month, in order: "year what happened".
 return {
   "1512 Michelangelo's Sistine Chapel ceiling is first shown",  -- 1
-  "1936 The BBC starts the world's first regular TV service",  -- 2
+  "1936 The BBC starts the world's first high-definition TV service",  -- 2
   "1718 John Montagu, the Earl of Sandwich, is born",  -- 3
   "1922 Howard Carter finds Tutankhamun's tomb",  -- 4
   "1605 The Gunpowder Plot is foiled",  -- 5

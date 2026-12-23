@@ -5,7 +5,7 @@ return {
   "1990 Germany is reunified",  -- 3
   "1957 Sputnik 1, the first satellite, is launched",  -- 4
   "1962 Dr. No, the first James Bond film, premieres",  -- 5
-  "1927 The Jazz Singer, the first talking film, opens",  -- 6
+  "1927 The Jazz Singer, the first feature-length talking film, opens",  -- 6
   "1959 Luna 3 sends the first pictures of the Moon's far side",  -- 7
   "1958 The first fully implanted heart pacemaker is fitted",  -- 8
   "1940 John Lennon is born",  -- 9

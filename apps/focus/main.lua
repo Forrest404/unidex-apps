@@ -141,8 +141,8 @@ function draw()
   unidex.centered(152, sub, "tiny")
   shown = left // 60
   if st.phase == "focus" or st.phase == "break" then unidex.wake_in((left % 60 + 1) * 1000) end
-  local hints = { idle = { "length", "start" }, focus = { "", "pause" }, paused = { "", "resume" },
-                  ["break"] = { "", "pause" }, pausedbreak = { "", "resume" } }
+  local hints = { idle = { "length", "start" }, focus = { "refresh", "pause" }, paused = { "", "resume" },
+                  ["break"] = { "refresh", "pause" }, pausedbreak = { "", "resume" } }
   local h = hints[st.phase] or { "", "" }
   unidex.hints(h[1], h[2], st.phase ~= "idle" and "stop" or "")
 end
@@ -155,6 +155,9 @@ end
 
 function onA()
   if st.phase == "idle" then st.len = st.len % #LENGTHS + 1; save(); return "partial" end
+  -- Running: redraw with the time that's really left. The press also restarts the sleep timer, so this is how you
+  -- wake the device to look without pausing the timer. The timer itself is kept by the clock and its data file.
+  if st.phase == "focus" or st.phase == "break" then return "partial" end
 end
 
 function onB()
